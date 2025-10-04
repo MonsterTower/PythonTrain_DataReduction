@@ -1,3 +1,5 @@
+# 源代码[MonsterTower/PythonTrain_DataReduction · GitHub](https://github.com/MonsterTower/PythonTrain_DataReduction)
+
 # 作业要求
 
 数据资源文件：[https://datadryad.org/stash/dataset/doi:10.5061/dryad.bzkh1899q]()
@@ -393,7 +395,6 @@ C:\Users\MonsterTower\AppData\Local\Programs\Python\Python313\Lib\multiprocessin
 C:\Users\MonsterTower\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\popen_spawn_win32.py:90: size=6264 B, count=31, average=202 B
 C:\Users\MonsterTower\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\context.py:337: size=6208 B, count=31, average=200 B
 程序运行耗时: 31.9707 秒
-
 ```
 
 处理结果：
@@ -404,4 +405,4 @@ C:\Users\MonsterTower\AppData\Local\Programs\Python\Python313\Lib\multiprocessin
 
 1.36 GB (1,465,527,013 字节)
 
-18.85%
+体积为原来的18.85%
